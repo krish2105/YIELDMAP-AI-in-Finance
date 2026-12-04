@@ -33,7 +33,7 @@ Developer articles
 Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place.
 
 Businesses By Stage Enterprises
-Team
+Small and medium teams
 Startups
 Nonprofits
 
@@ -134,8 +134,8 @@ Code Open more actions menu
 Latest commit
 
 History
-178 Commits
-178 Commits
+179 Commits
+179 Commits
 
 Folders and files
 Name Name Last commit message
