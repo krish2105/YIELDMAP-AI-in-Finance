@@ -5,7 +5,7 @@ title: Ejari tenancy registration
 source: Dubai Land Department guidance on Ejari
 source_url: https://dubailand.gov.ae/en/eservices/
 status: archived, but the page does not contain the cited terms
-retrieved: 2026-12-06T10:32:44+00:00 · sha256 925dc5b220347d05 · docs/sources/ejari
+retrieved: 2026-12-07T11:45:17+00:00 · sha256 53af6db98fdef8c8 · docs/sources/ejari
 expect_terms: Ejari, tenancy contract, registration
 lang: en
 ---
