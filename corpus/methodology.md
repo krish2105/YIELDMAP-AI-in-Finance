@@ -5,7 +5,7 @@ title: How YIELDMAP computes what it shows
 source: This project
 source_url: https://github.com/krish2105/YIELDMAP-AI-in-Finance
 status: archived and corroborated
-retrieved: 2026-12-09T15:03:09+00:00 · sha256 745e42aa127d4106 · docs/sources/methodology
+retrieved: 2026-12-10T16:58:42+00:00 · sha256 4e368bbf8d1ecb8a · docs/sources/methodology
 expect_terms: hedonic, repeat-sales, provenance
 lang: en
 ---
