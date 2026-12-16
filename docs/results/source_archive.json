@@ -1,56 +1,73 @@
 {
   "provenance": "REAL",
   "note": "Each page the corpus cites, fetched once and stored with a SHA-256 so a citation points at a fixed thing rather than at a URL that can change. A changed hash later is information, not a fault: it says the rule may have moved and the figures derived from it want re-checking.",
-  "generated_at": "2026-12-15T21:50:07+00:00",
+  "generated_at": "2026-12-16T13:34:39+00:00",
   "attempted": 5,
-  "archived": 1,
+  "archived": 4,
   "corroborated": 1,
-  "archived_without_corroboration": 0,
+  "archived_without_corroboration": 3,
   "corpus_documents_stamped": [
-    "methodology.md"
+    "dld_fees.md",
+    "ejari.md",
+    "methodology.md",
+    "rent_increase_rules.md"
   ],
   "sources": [
     {
       "key": "dld_fees",
       "url": "https://dubailand.gov.ae/en/services/",
-      "ok": false,
-      "status": 403,
-      "sha256": null,
-      "bytes": null,
-      "content_type": null,
-      "retrieved_at": null,
-      "text_chars": 0,
-      "redacted": 0,
-      "corroborated": null,
-      "missing_terms": [],
-      "error": "HTTP 403",
-      "notes": []
+      "ok": true,
+      "status": 200,
+      "sha256": "a34531307d9a215bf7cb957a892712f302d89fbc20270faa66e213a18887bfa1",
+      "bytes": 94206,
+      "content_type": "text/html; charset=utf-8",
+      "retrieved_at": "2026-12-16T13:34:36+00:00",
+      "text_chars": 1750,
+      "redacted": 1,
+      "corroborated": false,
+      "missing_terms": [
+        "4%",
+        "transfer fee",
+        "registration"
+      ],
+      "error": null,
+      "notes": [
+        "1 credential-shaped string(s) redacted from the stored copy; the sha256 is of the bytes as served",
+        "the page was archived but does not contain the terms this citation rests on \u2014 it is client-rendered, so a fetch returns the navigation and none of the substance"
+      ]
     },
     {
       "key": "ejari",
       "url": "https://dubailand.gov.ae/en/eservices/",
-      "ok": false,
-      "status": 403,
-      "sha256": null,
-      "bytes": null,
-      "content_type": null,
-      "retrieved_at": null,
-      "text_chars": 0,
-      "redacted": 0,
-      "corroborated": null,
-      "missing_terms": [],
-      "error": "HTTP 403",
-      "notes": []
+      "ok": true,
+      "status": 200,
+      "sha256": "c6f0e2c85820a07df9fab7e9ca705b61c028c7add904b469ad44d737cedffb05",
+      "bytes": 94224,
+      "content_type": "text/html; charset=utf-8",
+      "retrieved_at": "2026-12-16T13:34:36+00:00",
+      "text_chars": 1758,
+      "redacted": 1,
+      "corroborated": false,
+      "missing_terms": [
+        "Ejari",
+        "tenancy contract",
+        "registration"
+      ],
+      "error": null,
+      "notes": [
+        "1 credential-shaped string(s) redacted from the stored copy; the sha256 is of the bytes as served",
+        "the page was archived but does not contain the terms this citation rests on \u2014 it is client-rendered, so a fetch returns the navigation and none of the substance"
+      ]
     },
     {
       "key": "methodology",
       "url": "https://github.com/krish2105/YIELDMAP-AI-in-Finance",
       "ok": true,
       "status": 200,
-      "sha256": "5901f724a03dfd5a6007e842aa62b04231dfcba1c1f7dc84e01ef441c1982597",
-      "bytes": 314229,
+      "sha256": "46da7a6de76a04a6e63c0245db194058788e485cbde1ac530b57818ddb8a27a6",
+      "bytes": 313988,
       "content_type": "text/html; charset=utf-8",
-      "retrieved_at": "2026-12-15T21:50:07+00:00",
+      "retrieved_at": "2026-12-16T13:34:38+00:00",
       "text_chars": 12451,
       "redacted": 0,
       "corroborated": true,
@@ -61,24 +78,30 @@
     {
       "key": "rent_increase_rules",
       "url": "https://dubailand.gov.ae/en/eservices/rental-index/",
-      "ok": false,
-      "status": 403,
-      "sha256": null,
-      "bytes": null,
-      "content_type": null,
-      "retrieved_at": null,
-      "text_chars": 0,
-      "redacted": 0,
-      "corroborated": null,
-      "missing_terms": [],
-      "error": "HTTP 403",
-      "notes": []
+      "ok": true,
+      "status": 200,
+      "sha256": "1423bb9cdee38ffcb26b7664cfa9ca505051e07d99beb3e6adf31eb1e13fd5ad",
+      "bytes": 239547,
+      "content_type": "text/html; charset=utf-8",
+      "retrieved_at": "2026-12-16T13:34:39+00:00",
+      "text_chars": 5157,
+      "redacted": 4,
+      "corroborated": false,
+      "missing_terms": [
+        "rent increase",
+        "RERA"
+      ],
+      "error": null,
+      "notes": [
+        "4 credential-shaped string(s) redacted from the stored copy; the sha256 is of the bytes as served",
+        "the page was archived but does not contain the terms this citation rests on \u2014 it is client-rendered, so a fetch returns the navigation and none of the substance"
+      ]
     },
     {
       "key": "service_charges",
       "url": "https://dubailand.gov.ae/en/eservices/mollak/",
       "ok": false,
-      "status": 403,
+      "status": 404,
       "sha256": null,
       "bytes": null,
       "content_type": null,
@@ -87,7 +110,7 @@
       "redacted": 0,
       "corroborated": null,
       "missing_terms": [],
-      "error": "HTTP 403",
+      "error": "HTTP 404",
       "notes": []
     }
   ]
