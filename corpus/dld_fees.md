@@ -5,7 +5,7 @@ title: Transaction fees on a Dubai property purchase
 source: Dubai Land Department fee schedule
 source_url: https://dubailand.gov.ae/en/services/
 status: archived, but the page does not contain the cited terms
-retrieved: 2026-12-19T08:04:06+00:00 · sha256 5c79b86bf8b27af3 · docs/sources/dld_fees
+retrieved: 2026-12-20T08:21:30+00:00 · sha256 778a9502633417a3 · docs/sources/dld_fees
 expect_terms: 4%, transfer fee, registration
 lang: en
 ---
