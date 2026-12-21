@@ -90,7 +90,7 @@ YIELDMAP-AI-in-Finance
 Repository navigation
 
 Code
-Issues
+Issues 1  ( 1 )
 Pull requests 1  ( 1 )
 Actions
 Projects
@@ -134,8 +134,8 @@ Code Open more actions menu
 Latest commit
 
 History
-195 Commits
-195 Commits
+196 Commits
+196 Commits
 
 Folders and files
 Name Name Last commit message
