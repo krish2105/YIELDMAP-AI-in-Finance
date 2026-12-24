@@ -5,7 +5,7 @@ title: Rent increases on renewal in Dubai
 source: Dubai Land Department and RERA published guidance
 source_url: https://dubailand.gov.ae/en/eservices/rental-index/
 status: archived, but the page does not contain the cited terms
-retrieved: 2026-12-23T08:54:31+00:00 · sha256 f6f70cecaad2924a · docs/sources/rent_increase_rules
+retrieved: 2026-12-24T08:59:45+00:00 · sha256 b550a23ad626c129 · docs/sources/rent_increase_rules
 expect_terms: rental index, rent increase, RERA
 lang: en
 ---
